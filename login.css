@@ -1,0 +1,142 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* Navbar */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 0;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+}
+
+.main-logo {
+    height: 50px;
+    margin-right: 10px;
+}
+
+.tagline-logo {
+    height: 40px;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+}
+
+#leftItems,
+#rightmenu {
+    display: flex;
+    list-style: none;
+}
+
+#leftItems li,
+#rightmenu li {
+    margin-left: 20px;
+}
+
+#leftItems a,
+#rightmenu a {
+    text-decoration: none;
+    color: #003366;
+    font-weight: 600;
+}
+
+#leftItems a:hover,
+#rightmenu a:hover {
+    color: #00509e;
+}
+
+/* Login Section */
+.login-section {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 80vh;
+    background: #f4f6f9;
+}
+
+/* Login Box */
+.login-box {
+    width: 400px;
+    padding: 30px;
+    background: #ffffff;
+    border-radius: 10px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+}
+
+.login-box h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #003366;
+}
+
+/* Form */
+.form-group {
+    margin-bottom: 15px;
+    display: flex;
+    flex-direction: column;
+}
+
+.form-group label {
+    margin-bottom: 5px;
+    font-weight: 600;
+}
+
+.form-group input {
+    padding: 8px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    outline: none;
+}
+
+.form-group input:focus {
+    border-color: #003366;
+}
+
+/* Buttons */
+.login-btn {
+    width: 100%;
+    padding: 10px;
+    background: #003366;
+    color: #ffffff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+.login-btn:hover {
+    background: #00509e;
+}
+
+.register-text {
+    text-align: center;
+    margin-top: 15px;
+}
+
+.register-btn {
+    display: block;
+    text-align: center;
+    padding: 6px;
+    margin-top: 5px;
+    text-decoration: none;
+    border: 1px solid #003366;
+    border-radius: 5px;
+    color: #003366;
+}
+
+.register-btn:hover {
+    background: #003366;
+    color: #ffffff;
+}

@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>NIET | Contact Us</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="contact.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <div class="navbar">
+        <div class="logo-section">
+            <img src="Assests/nietlogo.png" alt="NIET Logo" class="main-logo">
+            <img src="Assests/get_future_ready.png" alt="Get Future Ready" class="tagline-logo">
+        </div>
+
+        <nav>
+            <ul class="nav-links">
+                <li><a href="Home.html">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="courses.html">Courses</a></li>
+                <li><a href="contact.html" class="active">Contact Us</a></li>
+            </ul>
+        </nav>
+    </div>
+
+    <!-- Contact Section -->
+    <div class="contact-section">
+
+        <h1>Contact Us</h1>
+
+        <div class="contact-container">
+
+            <!-- Contact Form -->
+            <div class="contact-form">
+                <h3>Send Us a Message</h3>
+                <form action="contact_process.php" method="POST">
+                <input type="text" name="fullname" placeholder="Full Name" required>
+                <input type="email" name="email" placeholder="Email Address" required>
+                <input type="text" name="subject" placeholder="Subject" required>
+                <textarea name="message" rows="5" placeholder="Your Message" required></textarea>
+                <button type="submit">Submit</button>
+                </form>
+            </div>
+
+            <!-- Contact Details -->
+            <div class="contact-details">
+                <h3>Contact Information</h3>
+                <p><strong>Address:</strong><br>
+                NIET, 19 Knowledge Park II,<br>
+                Greater Noida, Uttar Pradesh - 201306</p>
+
+                <p><strong>Phone:</strong><br>
+                +91-XXXXXXXXXX</p>
+
+                <p><strong>Email:</strong><br>
+                info@niet.co.in</p>
+            </div>
+
+        </div>
+    </div>
+
+</body>
+</html>

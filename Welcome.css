@@ -1,0 +1,77 @@
+/* Import existing styles to maintain header/footer consistency */
+@import url("Home.css");
+
+.welcome-hero {
+    height: 80vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    /* Updated background color to your specific hex code */
+    background-color: #313030; 
+    color: white;
+}
+
+.sub-heading {
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    font-weight: 600;
+    color: #ffcc00; /* Yellow accent from your image */
+    display: block;
+    margin-bottom: 15px;
+}
+
+.welcome-container h1 {
+    font-size: 4rem; /* Larger font as seen in image */
+    font-weight: 800;
+    margin-bottom: 20px;
+}
+
+.welcome-container p {
+    font-size: 1.1rem;
+    margin-bottom: 30px;
+    opacity: 0.9;
+}
+
+.cta-group {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+}
+
+/* Solid Blue Button */
+.btn-primary-custom {
+    background-color: #0056b3;
+    color: white;
+    padding: 12px 35px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+    border: none;
+    transition: 0.3s;
+}
+
+/* Outlined White Button */
+.btn-secondary-custom {
+    border: 2px solid #ffffff;
+    color: white;
+    padding: 12px 35px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+    background: transparent;
+    transition: 0.3s;
+}
+
+.btn-primary-custom:hover { background-color: #004494; }
+.btn-secondary-custom:hover { background-color: rgba(255, 255, 255, 0.1); }
+
+/* Animation */
+.fade-in-up {
+    animation: fadeInUp 1s ease-out;
+}
+
+@keyframes fadeInUp {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
